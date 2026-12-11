@@ -1,0 +1,145 @@
+﻿@import './styles/tokens.css';
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 1rem/1.6 'Segoe UI', system-ui, sans-serif;
+}
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: .5rem;
+  left: 1rem;
+  z-index: 1;
+  padding: .5rem 1rem;
+  background: var(--surface);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus { transform: none; }
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-header-inner {
+  max-width: var(--page-width);
+  min-height: 4.5rem;
+  margin: auto;
+  padding: .75rem clamp(1rem, 4vw, 3rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
+}
+
+.brand {
+  font-weight: 750;
+  letter-spacing: -.035em;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem;
+}
+
+.site-nav a {
+  padding: .4rem .75rem;
+  border-radius: .65rem;
+  text-decoration: none;
+  color: var(--muted);
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current='page'] {
+  color: var(--accent-hover);
+  background: var(--quiet);
+}
+
+.page {
+  max-width: var(--page-width);
+  margin: auto;
+  padding: clamp(1.5rem, 7vw, 6rem) clamp(1rem, 4vw, 3rem);
+}
+
+.panel {
+  padding: clamp(1.25rem, 6vw, 5rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.overview {
+  background: radial-gradient(ellipse at top right, var(--quiet), transparent 68%), var(--surface);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 4.25rem);
+  line-height: 1.04;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+
+p { color: var(--muted); }
+
+.action-link,
+.speech-controls button {
+  display: inline-block;
+  padding: .65rem 1rem;
+  border: 1px solid transparent;
+  border-radius: .65rem;
+  background: var(--accent);
+  color: white;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.action-link:hover,
+.speech-controls button:not(:disabled):hover { background: var(--accent-hover); }
+
+.speech-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 1rem;
+}
+
+.speech-controls button { cursor: pointer; }
+.speech-controls button:disabled { opacity: .55; cursor: default; }
+
+.speech-transcript {
+  display: block;
+  width: 100%;
+  min-height: 12rem;
+  margin-top: .35rem;
+  padding: .85rem;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+  resize: vertical;
+}
+
+.speech-error { color: #982c32; }
+
+@media (max-width: 36rem) {
+  .wide-break { display: none; }
+}

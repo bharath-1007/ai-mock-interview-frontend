@@ -1,0 +1,103 @@
+﻿.interview-setup {
+  max-width: 54rem;
+  margin-inline: auto;
+}
+
+.interview-setup h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.interview-setup-form {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+
+.interview-types {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.interview-types legend,
+.interview-field {
+  font-weight: 650;
+}
+
+.interview-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .65rem;
+  margin-top: .4rem;
+}
+
+.interview-option {
+  display: flex;
+  align-items: baseline;
+  gap: .55rem;
+  padding: .8rem;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  cursor: pointer;
+}
+
+.interview-option:has(:checked) {
+  border-color: var(--accent);
+  background: var(--quiet);
+}
+
+.interview-option input {
+  accent-color: var(--accent);
+}
+
+.interview-option small {
+  display: block;
+  color: var(--muted);
+}
+
+.interview-field {
+  display: grid;
+  gap: .3rem;
+}
+
+.interview-field input,
+.interview-field select {
+  width: 100%;
+  min-width: 0;
+  padding: .65rem .85rem;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+
+.interview-resume,
+.interview-error {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.interview-submit {
+  justify-self: start;
+  cursor: pointer;
+}
+
+.interview-submit:disabled {
+  opacity: .65;
+  cursor: default;
+}
+
+.interview-error { color: #982c32; }
+
+.interview-summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .35rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.interview-summary dt { font-weight: 650; }
+.interview-summary dd { margin: 0; overflow-wrap: anywhere; }

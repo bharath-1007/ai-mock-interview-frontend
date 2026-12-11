@@ -1,0 +1,28 @@
+﻿.history-actions {
+  margin: 1.25rem 0;
+}
+
+.history-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+.history-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .45rem;
+}
+
+.history-card h2,
+.history-card p {
+  margin: 0;
+}
+
+.history-card time {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.history-card .action-link {
+  margin-top: .35rem;
+}

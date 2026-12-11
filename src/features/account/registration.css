@@ -1,0 +1,59 @@
+﻿.registration {
+  max-width: 43rem;
+  margin-inline: auto;
+}
+
+.registration h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.registration-form {
+  margin-top: 1.75rem;
+}
+
+.registration-form fieldset {
+  display: grid;
+  gap: 1rem;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.registration-field {
+  display: grid;
+  gap: .3rem;
+}
+
+.registration-field label {
+  font-weight: 650;
+}
+
+.registration-field input {
+  width: 100%;
+  min-width: 0;
+  padding: .65rem .85rem;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+
+.registration-field small {
+  color: var(--muted);
+}
+
+.registration-submit {
+  justify-self: start;
+  cursor: pointer;
+}
+
+.registration-submit:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.registration-error {
+  color: #982c32;
+}

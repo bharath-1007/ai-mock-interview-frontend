@@ -1,0 +1,12 @@
+﻿:root {
+  --canvas: #edf1ea;
+  --surface: #fcfdf9;
+  --ink: #172c25;
+  --muted: #4c6157;
+  --accent: #176047;
+  --accent-hover: #104834;
+  --border: #d9e2d9;
+  --quiet: #e2efe7;
+  --radius: 1.5rem;
+  --page-width: 72rem;
+}

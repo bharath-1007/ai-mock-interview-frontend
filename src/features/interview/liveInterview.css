@@ -1,0 +1,65 @@
+﻿.live-interview {
+  max-width: 58rem;
+  margin-inline: auto;
+}
+
+.live-interview h1 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.live-interview h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.live-question,
+.live-evaluation {
+  padding: clamp(.85rem, 3vw, 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: .85rem;
+  background: var(--quiet);
+  overflow-wrap: anywhere;
+}
+
+.live-difficulty {
+  margin: .35rem 0;
+  text-transform: capitalize;
+}
+
+.live-question-text {
+  margin-bottom: 0;
+  color: var(--ink);
+  font-size: 1.12rem;
+}
+
+.live-answer,
+.live-evaluation {
+  margin-top: 1rem;
+}
+
+.live-answer p {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.live-action {
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.live-action:disabled {
+  opacity: .65;
+  cursor: default;
+}
+
+.live-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  gap: .6rem;
+}
+
+.live-metrics dt { color: var(--muted); }
+.live-metrics dd { margin: 0; font-weight: 650; }
+
+.live-action + .live-action { margin-inline-start: .5rem; }
